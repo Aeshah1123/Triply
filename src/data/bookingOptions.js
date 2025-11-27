@@ -35,8 +35,8 @@ export const budgetLevels = [
 export const destinationMapping = {
   'لندن - المملكة المتحدة': 'london',
   'باريس - فرنسا': 'paris',
-  'القاهرة - مصر': 'cairo',
-  'إسطنبول - تركيا': 'istanbul',
+  'القاهرة - مصر': 'egypt',
+  'إسطنبول - تركيا': 'turkey',
   'دبي - الإمارات العربية المتحدة': 'dubai'
 };
 
